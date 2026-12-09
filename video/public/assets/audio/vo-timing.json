@@ -1,0 +1,129 @@
+{
+  "vo-scene-0": {
+    "file": "assets/audio/vo-scene-0.mp3",
+    "sizeBytes": 59472,
+    "endMs": 9897,
+    "boundaries": [
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 100,
+        "durationMs": 9797,
+        "text": "Dua puluh tujuh tahun perjalanan teknologi informasi... mengiringi langkah Perumda Air Minum Tirta Sukapura, dari pencatatan manual menuju layanan berbasis data."
+      }
+    ]
+  },
+  "vo-scene-1": {
+    "file": "assets/audio/vo-scene-1.mp3",
+    "sizeBytes": 97488,
+    "endMs": 16195,
+    "boundaries": [
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 100,
+        "durationMs": 5767,
+        "text": "Semuanya bermula pada tahun 1999 hingga 2004."
+      },
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 5817,
+        "durationMs": 10378,
+        "text": "Di era komputer desktop dan sistem DOS, aplikasi keuangan, billing awal, serta pencatatan aset tetap menjadi fondasi pertama komputerisasi perusahaan."
+      }
+    ]
+  },
+  "vo-scene-2": {
+    "file": "assets/audio/vo-scene-2.mp3",
+    "sizeBytes": 84240,
+    "endMs": 13973,
+    "boundaries": [
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 100,
+        "durationMs": 5992,
+        "text": "Memasuki 2011 dan 2012, jarak antar unit mulai dijembatani."
+      },
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 6042,
+        "durationMs": 7931,
+        "text": "Pembayaran tagihan terhubung secara daring bersama PT Pos, menandai lahirnya cikal bakal SIMPADU dan sewa server terpusat."
+      }
+    ]
+  },
+  "vo-scene-3": {
+    "file": "assets/audio/vo-scene-3.mp3",
+    "sizeBytes": 102240,
+    "endMs": 16972,
+    "boundaries": [
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 100,
+        "durationMs": 6853,
+        "text": "Lalu pada 2015 hingga 2021, terjadi pergeseran besar ke web dan mobile."
+      },
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 6903,
+        "durationMs": 10069,
+        "text": "CATER Apps untuk baca meter, kepegawaian, inventori, pengaduan online, website resmi, hingga Simpay hadir langsung di genggaman."
+      }
+    ]
+  },
+  "vo-scene-4": {
+    "file": "assets/audio/vo-scene-4.mp3",
+    "sizeBytes": 90288,
+    "endMs": 14986,
+    "boundaries": [
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 100,
+        "durationMs": 6533,
+        "text": "Di rentang 2023 sampai 2025, fokus bergeser ke kedalaman data."
+      },
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 6583,
+        "durationMs": 8403,
+        "text": "Database dirapikan, sistem billing disempurnakan, dan purwarupa pemetaan jaringan pipa berbasis GIS mulai dibangun."
+      }
+    ]
+  },
+  "vo-scene-5": {
+    "file": "assets/audio/vo-scene-5.mp3",
+    "sizeBytes": 81648,
+    "endMs": 13556,
+    "boundaries": [
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 100,
+        "durationMs": 5992,
+        "text": "Kini di tahun 2026, seluruh aliran informasi menyatu secara real-time."
+      },
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 6042,
+        "durationMs": 7514,
+        "text": "Data logger IoT memantau tekanan dan debit air, ditopang infrastruktur hybrid dan Command Center empat layar."
+      }
+    ]
+  },
+  "vo-scene-6": {
+    "file": "assets/audio/vo-scene-6.mp3",
+    "sizeBytes": 72000,
+    "endMs": 11945,
+    "boundaries": [
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 100,
+        "durationMs": 5864,
+        "text": "Inilah pijakan menuju Master Plan IT 2027 hingga 2030."
+      },
+      {
+        "type": "SentenceBoundary",
+        "offsetMs": 5914,
+        "durationMs": 6031,
+        "text": "Perumda Air Minum Tirta Sukapura, melangkah pasti mewujudkan Smart Water Utility."
+      }
+    ]
+  }
+}

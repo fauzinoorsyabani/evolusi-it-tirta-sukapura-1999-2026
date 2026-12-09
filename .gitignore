@@ -1,0 +1,26 @@
+# Dependencies & builds
+node_modules/
+video/node_modules/
+video/out/
+video/build/
+video/.remotion/
+
+# Blender backups & heavy temp renders
+*.blend1
+*.blend2
+*.blend@
+blender/exports/*.mp4
+blender/exports/*.mkv
+blender/exports/*.exr
+blender/exports/tmp/
+
+# Local internal reference assets (do not publish to public repo)
+doc-pdam/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
+.env.local
